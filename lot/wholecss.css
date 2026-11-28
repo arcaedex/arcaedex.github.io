@@ -61,7 +61,13 @@ button{
         color:white;
         font-weight:bold;
     }
-
+    width:100%;
+    max-width:100px;
+    height:auto;
+    display:block;
+    margin-left:auto;
+    margin-right:auto;
+    cursor:pointer;
 }
 .image{
     background-color:rgb(41, 41, 41);
@@ -73,16 +79,18 @@ button{
     background-color:rgb(41, 41, 41);
 }
 .menuButton{
+    font-family: "DotGothic16", sans-serif;;
 display:flex;
 padding:10px;
 margin: 10px 10px 10px 10px;
-width:200px;
+width:300px;
 height:50px;
 text-align:center;
 justify-content:center;
 border-color: white;
-background-color:rgb(180, 180, 180);
-color:black;
+background:linear-gradient(rgb(117, 117, 117), rgb(36, 36, 36));
+color:rgb(255, 255, 255);
+border:white 2px solid;
 text-decoration:none;
 font-size:1.5em;
 }
@@ -91,6 +99,12 @@ font-size:1.5em;
         color:rgb(194, 174, 0);
     }
     font-size:1.5em;
+}
+
+.time{
+    font-family: "DotGothic16", sans-serif;
+    color:rgb(255, 255, 255);
+    font-size:1.4em;
 }
 
 /* CHARACTERS */
