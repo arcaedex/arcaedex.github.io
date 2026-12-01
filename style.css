@@ -1,0 +1,25 @@
+html{
+    background-color:rgb(14, 24, 58);
+    color:rgb(255, 126, 117);
+    font-size:1.2rem;
+}
+
+
+
+/* PROJECTION PAGE */
+
+.projectionContainer{
+    padding:20px;
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr 2fr;
+    grid-template-rows: 2fr 1fr;
+    grid-template-areas:
+        "main main main text"
+        "small1 small2 small3 text";
+}
+.projectionMain{
+    grid-area: main;
+}
+.projectionText{
+    grid-area: text;
+}
