@@ -5,16 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projection Work</title>
     <link rel="stylesheet" href="mainstyle.css">
+
+    <style>
+        .norlinContainer{
+            display:grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            grid-template-areas:
+            "mainvid secvid"
+            "image text"
+            ;
+        }
+    </style>
 </head>
 <body>
     <div class="norlin">
         <h1>Shine On Norlin</h1>
-        <div class="projectionContainer">
-            <div class="projectionMain">
-                <!-- <img class="image" id="denverTowerMain" src="steamhappy.png" title="" alt="" style="width:100%;max-width:500px;height:auto;display:block;margin-left:auto;margin-right:auto;"> -->
-                 <div style="padding:56.25% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/1252822453?autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:800px;height:100%;" title="ShineOnNorlin_MINE"></iframe></div>
-            </div>
-            <div class="projectionText">
+        <div class="norlinContainer">
+            <div style="position:relative;padding:25%;grid-area:mainvid;">
+                <iframe src="https://player.vimeo.com/video/1252822453?h=e74f44a390&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;left:0;top:0;width:100%;max-width:900px;height:100%;" title="ShineOnNorlin"></iframe></div>
+            <div class="text" style="grid-area:text;padding:50px;">
                 <p>Projected October 1st to November 1st 2026, the Shine On Norlin event
                     showcased CU Boulder student works on the west side of Norlin Library.
                     My projection featured a pixel aquarium with underwater life moving about: 
@@ -28,19 +38,20 @@
                     Copyright: © 2026  University of Colorado Boulder, College of Communication, Media, Design and Information. Used with permission for educational/portfolio display.
                 </p>
             </div>
-            <div style="padding:75% 0 0 0;position:relative;grid-area:small1;"><iframe src="https://player.vimeo.com/video/1252823513?h=d443643f31&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:300px;height:100%;" title="NorlinTrimmed"></iframe></div>
-                <img class="image" id="denverTowerMain" src="NorlinCapture.png" title="" alt="" style="width:400px;max-width:700px;height:auto;display:block;margin-left:auto;margin-right:auto;grid-area:small2;">
-            
+            <div style="position:relative;padding:25%;grid-area:secvid;">
+                <iframe src="https://player.vimeo.com/video/1252823513?h=d443643f31&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;left:0;top:0;width:100%;max-width:900px;height:100%;" title="NorlinTrimmed"></iframe>
+            </div>
+                <img class="image" id="norlinImage" src="NorlinCapture.png" title="" alt="" style="padding:50px;width:100%;max-width:800px;height:auto;display:block;margin-left:auto;margin-right:auto;grid-area:image;">
         </div>
     </div>
-
+<br>
     <div class="denverTower">
         <h1>Denver Tower</h1>
         <div class="projectionContainer">
             <div class="projectionMain">
                 <img class="image" id="denverTowerMain" src="steamhappy.png" title="" alt="" style="width:100%;max-width:500px;height:auto;display:block;margin-left:auto;margin-right:auto;">
             </div>
-            <div class="projectionText">Projection on the Denver Clocktower, part of the Denevr Night Lights artist program. Video to be added</div>
+            <div class="projectionText">Projection on the Denver Clocktower, part of the Denver Night Lights artist program. Video to be added</div>
             
                 <img class="image" id="denverTowerMain" src="steamhappy.png" title="" alt="" style="width:100%;max-width:100px;height:auto;display:block;margin-left:auto;margin-right:auto;grid-area:small1;">
                 <img class="image" id="denverTowerMain" src="steamhappy.png" title="" alt="" style="width:100%;max-width:100px;height:auto;display:block;margin-left:auto;margin-right:auto;grid-area:small2;">
